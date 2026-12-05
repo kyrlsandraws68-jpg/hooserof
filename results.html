@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1030">
+  <title>النتائج الدراسية - مدرسة هوس ايروف للشمامسة</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <canvas id="incense" aria-hidden="true"></canvas>
+    <div class="emblem sm">
+      <svg class="ring ring-dash" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="144"/></svg>
+      <img src="logo.png" alt="شعار مدرسة هوس ايروف للشمامسة" class="logo">
+    </div>
+    <h1 class="page-title">مدرسة هوس ايروف للشمامسة</h1>
+    <p>النتائج الدراسية والاستعلام عن الكود</p>
+  </header>
+
+  <main>
+    <div class="page-buttons">
+      <a class="btn" href="index.html">الصفحة الرئيسية</a>
+    </div>
+
+    <!-- القائمة الرئيسية -->
+    <div id="menu" class="options reveal">
+      <button type="button" class="option-btn" data-target="code-panel">الاستعلام عن الكود</button>
+      <button type="button" class="option-btn" data-target="result-panel">الاستعلام عن نتيجة فصل أكتوبر 2025</button>
+    </div>
+
+    <!-- الاستعلام عن الكود -->
+    <div id="code-panel" class="lookup-box panel reveal" hidden>
+      <label for="student-name">اكتب اسمك</label>
+      <div class="lookup-row">
+        <input id="student-name" type="text" placeholder="الاسم" autocomplete="off">
+        <button type="button" data-action="code">عرض</button>
+      </div>
+      <div class="output"></div>
+      <button type="button" class="back-link">رجوع</button>
+    </div>
+
+    <!-- الاستعلام عن النتيجة -->
+    <div id="result-panel" class="lookup-box panel reveal" hidden>
+      <label for="student-code">اكتب الكود بتاعك</label>
+      <div class="lookup-row">
+        <input id="student-code" type="text" placeholder="MK12345678" autocomplete="off">
+        <button type="button" data-action="result">عرض</button>
+      </div>
+      <div class="output"></div>
+      <button type="button" class="back-link">رجوع</button>
+    </div>
+  </main>
+
+  <script>
+    const menu = document.getElementById("menu");
+    const panels = document.querySelectorAll(".panel");
+
+    function showMenu() {
+      panels.forEach(p => p.hidden = true);
+      menu.hidden = false;
+    }
+
+    document.querySelectorAll(".option-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        menu.hidden = true;
+        document.getElementById(btn.dataset.target).hidden = false;
+      });
+    });
+
+    document.querySelectorAll(".back-link").forEach(btn => {
+      btn.addEventListener("click", showMenu);
+    });
+
+    document.querySelectorAll("[data-action]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const panel = btn.closest(".panel");
+        const value = panel.querySelector("input").value.trim();
+        const output = panel.querySelector(".output");
+
+        if (!value) {
+          output.textContent = "من فضلك اكتب البيانات الأول.";
+          return;
+        }
+        // هنا هنربط بيانات النتائج لاحقًا
+        output.textContent = "الصفحة لسه مش متوصلة بالبيانات.";
+      });
+    });
+  </script>
+</body>

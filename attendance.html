@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1030">
+  <title>متابعة حضوري - مدرسة هوس ايروف للشمامسة</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <canvas id="incense" aria-hidden="true"></canvas>
+    <div class="emblem sm">
+      <svg class="ring ring-dash" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="144"/></svg>
+      <img src="logo.png" alt="شعار مدرسة هوس ايروف للشمامسة" class="logo">
+    </div>
+    <h1 class="page-title">مدرسة هوس ايروف للشمامسة</h1>
+    <p>متابعة حضوري</p>
+  </header>
+
+  <main>
+    <div class="page-buttons">
+      <a class="btn" href="index.html">الصفحة الرئيسية</a>
+    </div>
+
+    <div class="lookup-box reveal">
+      <label for="code">اكتب الكود بتاعك</label>
+      <div class="lookup-row">
+        <input id="code" type="text" placeholder="MK12345678" autocomplete="off">
+        <button id="search-btn" type="button">عرض</button>
+      </div>
+      <div id="result"></div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("search-btn").addEventListener("click", function () {
+      const code = document.getElementById("code").value.trim();
+      const result = document.getElementById("result");
+
+      if (!code) {
+        result.textContent = "من فضلك اكتب الكود الأول.";
+        return;
+      }
+
+      // هنا هنربط بيانات الحضور لما نوصّل الشيت
+      result.textContent = "الصفحة لسه مش متوصلة بالبيانات.";
+    });
+  </script>
+</body>
+</html>

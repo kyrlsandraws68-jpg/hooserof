@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1030">
+  <title>مدرسة هوس ايروف للشمامسة</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <canvas id="incense" aria-hidden="true"></canvas>
+
+    <div class="emblem">
+      <svg class="ring ring-text" viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <path id="ring-path" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/>
+        </defs>
+        <text>
+          <textPath href="#ring-path" textLength="1064" lengthAdjust="spacing">ΑΓΙΟΣ Ο ΘΕΟΣ ✦ ΑΓΙΟΣ ΙΣΧΥΡΟΣ ✦ ΑΓΙΟΣ ΑΘΑΝΑΤΟΣ ✦ ΕΛΕΗΣΟΝ ΗΜΑΣ ✦</textPath>
+        </text>
+      </svg>
+      <svg class="ring ring-dash" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="144"/>
+      </svg>
+      <img src="logo.png" alt="شعار مدرسة هوس ايروف للشمامسة" class="logo">
+    </div>
+
+    <h1 class="title">
+      <span class="w" style="--i:0">مدرسة</span>
+      <span class="w" style="--i:1">هوس</span>
+      <span class="w" style="--i:2">ايروف</span>
+      <span class="w" style="--i:3">للشمامسة</span>
+    </h1>
+    <p class="address">كاتدرائية الشهيد العظيم مارمينا والبابا كيرلس السادس - الحي السادس عشر - مدينة العاشر من رمضان</p>
+
+    <a class="scroll-cue" href="#services" aria-label="انزل للخدمات"></a>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">      <span>مدرسة هوس ايروف للشمامسة ✦ كاتدرائية الشهيد العظيم مارمينا والبابا كيرلس السادس ✦</span>
+      <span>مدرسة هوس ايروف للشمامسة ✦ كاتدرائية الشهيد العظيم مارمينا والبابا كيرلس السادس ✦</span>
+      <span>مدرسة هوس ايروف للشمامسة ✦ كاتدرائية الشهيد العظيم مارمينا والبابا كيرلس السادس ✦</span>
+      <span>مدرسة هوس ايروف للشمامسة ✦ كاتدرائية الشهيد العظيم مارمينا والبابا كيرلس السادس ✦</span>
+    </div>
+  </div>
+
+  <main id="services">
+    <nav class="cards" aria-label="خدمات المدرسة">
+      <a class="card reveal" href="registration.html">
+        <span class="card-title">تسجيل فصل دراسي سبتمبر 2026</span>
+        <span class="card-desc">التسجيل في الفصول الدراسية الجديدة</span>
+      </a>
+
+      <a class="card reveal" href="attendance.html">
+        <span class="card-title">الاستعلام عن الحضور والغياب</span>
+        <span class="card-desc">اكتب كودك وتابع حضورك</span>
+      </a>
+
+      <a class="card reveal" href="results.html">
+        <span class="card-title">النتائج الدراسية</span>
+        <span class="card-desc">استعلم عن نتيجتك أو عن كود الطالب</span>
+      </a>
+
+      <a class="card reveal" href="https://hous-erouf.vercel.app/" target="_blank" rel="noopener">
+        <span class="card-title">موقع الألحان والصوتيات</span>
+        <span class="card-desc">تدريب وحفظ الألحان القبطية</span>
+      </a>
+    </nav>
+
+    <section class="map-section reveal">
+      <h2>موقعنا</h2>
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?ll=30.345787,31.761459&z=17&output=embed"
+          loading="lazy"
+          title="موقع الكاتدرائية على الخريطة">
+        </iframe>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
